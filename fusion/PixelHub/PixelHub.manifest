@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "PixelHub",
+  "author": "",
+  "description": {
+    "": "PixelHub parametric enclosure, tray lid and louvered roof"
+  },
+  "version": "1.0.0",
+  "supportedOS": "windows|mac",
+  "runOnStartup": false,
+  "editEnabled": true
+}

@@ -1,0 +1,9 @@
+/work/
+/backup/
+/fusion/PixelHub/.vscode/
+/fusion/PixelHub/__pycache__/
+/output/PixelHub*.audit.json
+/output/PixelHub*.f3d
+/output/PixelHub*.3mf
+!/output/PixelHub-R8.3mf
+/output/PixelHub*.tmp
